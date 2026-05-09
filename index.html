@@ -1,153 +1,436 @@
+```html id="6okfdy"
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Documentation Wesbite</title>
+
+    <title>JavaScript Documentation</title>
+
     <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
+    <!-- Sidebar Navigation -->
+
     <header>
       <nav>
-        <h1>Javascript Documentation</h1>
+        <h1>JavaScript Documentation</h1>
+
         <ul>
           <a href="#Introduction">
             <li>Introduction</li>
           </a>
-          <a href="#What_you_should_already_know"
-            ><li>What you should already know</li></a
-          >
-          <a href="#JavaScript_and_Java"><li>JavaScript and Java</li></a>
-          <a href="#Hello_world"><li>Hello world</li></a>
-          <a href="#Variables"><li>Variables</li></a>
+
+          <a href="#What_you_should_already_know">
+            <li>What you should already know</li>
+          </a>
+
+          <a href="#JavaScript_and_Java">
+            <li>JavaScript and Java</li>
+          </a>
+
+          <a href="#Variables">
+            <li>Variables</li>
+          </a>
+
+          <a href="#Data_Types">
+            <li>Data Types</li>
+          </a>
+
+          <a href="#Operators">
+            <li>Operators</li>
+          </a>
+
+          <a href="#Functions">
+            <li>Functions</li>
+          </a>
+
+          <a href="#Loops">
+            <li>Loops</li>
+          </a>
+
+          <a href="#Arrays">
+            <li>Arrays</li>
+          </a>
+
+          <a href="#Objects">
+            <li>Objects</li>
+          </a>
+
+          <a href="#DOM_Manipulation">
+            <li>DOM Manipulation</li>
+          </a>
+
+          <a href="#ES6_Features">
+            <li>ES6 Features</li>
+          </a>
+
+          <a href="#Async_JavaScript">
+            <li>Async JavaScript</li>
+          </a>
+
+          <a href="#Conclusion">
+            <li>Conclusion</li>
+          </a>
         </ul>
       </nav>
     </header>
+
+    <!-- Main Content -->
+
     <main>
+
+      <!-- Introduction -->
+
       <section id="Introduction">
         <h2>Introduction</h2>
+
         <article>
           <p>
-            JavaScript is a cross-platform, object-oriented scripting language.
-            It is a small and lightweight language. Inside a host environment
-            (for example, a web browser), JavaScript can be connected to the
-            objects of its environment to provide programmatic control over
-            them.
+            JavaScript is one of the most popular programming languages in the
+            world. It is used to create interactive and dynamic websites.
           </p>
+
           <p>
-            JavaScript contains a standard library of objects, such as Array,
-            Date, and Math, and a core set of language elements such as
-            operators, control structures, and statements. Core JavaScript can
-            be extended for a variety of purposes by supplementing it with
-            additional objects; for example:
+            JavaScript works on browsers and servers. It allows developers to
+            build web applications, mobile apps, games, APIs, and even AI-based
+            solutions.
           </p>
-          <ul>
-            <li>
-              Client-side JavaScript extends the core language by supplying
-              objects to control a browser and its Document Object Model (DOM).
-              For example, client-side extensions allow an application to place
-              elements on an HTML form and respond to user events such as mouse
-              clicks, form input, and page navigation.
-            </li>
-            <li>
-              Server-side JavaScript extends the core language by supplying
-              objects relevant to running JavaScript on a server. For example,
-              server-side extensions allow an application to communicate with a
-              database, provide continuity of information from one invocation to
-              another of the application, or perform file manipulations on a
-              server.
-            </li>
-          </ul>
+
+          <p>
+            Modern JavaScript frameworks like React, Angular, and Vue make web
+            development faster and more powerful.
+          </p>
         </article>
       </section>
+
+      <!-- Basic Knowledge -->
+
       <section id="What_you_should_already_know">
         <h2>What you should already know</h2>
+
         <article>
-          <p>This guide assumes you have the following basic background:</p>
+          <p>
+            Before learning JavaScript, you should have basic knowledge of:
+          </p>
 
           <ul>
-            <li>
-              A general understanding of the Internet and the World Wide Web
-              (WWW).
-            </li>
-            <li>Good working knowledge of HyperText Markup Language (HTML).</li>
-            <li>
-              Some programming experience. If you are new to programming, try
-              one of the tutorials linked on the main page about JavaScript.
-            </li>
+            <li>HTML structure and tags</li>
+            <li>CSS styling and layouts</li>
+            <li>Basic internet and browser knowledge</li>
+            <li>Programming fundamentals</li>
           </ul>
         </article>
       </section>
+
+      <!-- Java vs JS -->
+
       <section id="JavaScript_and_Java">
         <h2>JavaScript and Java</h2>
+
         <article>
           <p>
-            JavaScript and Java are similar in some ways but fundamentally
-            different in some others. The JavaScript language resembles Java but
-            does not have Java's static typing and strong type checking.
-            JavaScript follows most Java expression syntax, naming conventions
-            and basic control-flow constructs which was the reason why it was
-            renamed from LiveScript to JavaScript.
+            JavaScript and Java are different programming languages.
           </p>
 
           <p>
-            In contrast to Java's compile-time system of classes built by
-            declarations, JavaScript supports a runtime system based on a small
-            number of data types representing numeric, Boolean, and string
-            values. JavaScript has a prototype-based object model instead of the
-            more common class-based object model. The prototype-based model
-            provides dynamic inheritance; that is, what is inherited can vary
-            for individual objects. JavaScript also supports functions without
-            any special declarative requirements. Functions can be properties of
-            objects, executing as loosely typed methods.
+            JavaScript is lightweight, dynamic, and mostly used for web
+            development, while Java is object-oriented and commonly used for
+            enterprise applications.
           </p>
-          <p>
-            JavaScript is a very free-form language compared to Java. You do not
-            have to declare all variables, classes, and methods. You do not have
-            to be concerned with whether methods are public, private, or
-            protected, and you do not have to implement interfaces. Variables,
-            parameters, and function return types are not explicitly typed.
-          </p>
-        </article>
-      </section>
-      <section id="Hello_world">
-        <h2>Hello world</h2>
-        <article>
-          To get started with writing JavaScript, open the Scratchpad and write
-          your first "Hello world" JavaScript code:
-          <code
-            >function greetMe(yourName) { alert("Hello " + yourName); }
-            greetMe("World");
-          </code>
 
-          Select the code in the pad and hit Ctrl+R to watch it unfold in your
-          browser!
+          <p>
+            JavaScript runs directly inside browsers whereas Java applications
+            run on the Java Virtual Machine (JVM).
+          </p>
         </article>
       </section>
+
+      <!-- Variables -->
+
       <section id="Variables">
         <h2>Variables</h2>
+
         <article>
           <p>
-            You use variables as symbolic names for values in your application.
-            The names of variables, called identifiers, conform to certain
-            rules.
+            Variables are containers used to store data values.
           </p>
+
           <p>
-            A JavaScript identifier must start with a letter, underscore (_), or
-            dollar sign ($); subsequent characters can also be digits (0-9).
-            Because JavaScript is case sensitive, letters include the characters
-            "A" through "Z" (uppercase) and the characters "a" through "z"
-            (lowercase).
+            In JavaScript we can create variables using:
           </p>
+
+          <code>
+let name = "Suman";
+
+const age = 22;
+
+var city = "Bangalore";
+          </code>
+
+          <ul>
+            <li><strong>let</strong> → block scoped</li>
+            <li><strong>const</strong> → constant value</li>
+            <li><strong>var</strong> → old variable keyword</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Data Types -->
+
+      <section id="Data_Types">
+        <h2>Data Types</h2>
+
+        <article>
           <p>
-            You can use ISO 8859-1 or Unicode letters such as å and ü in
-            identifiers. You can also use the Unicode escape sequences as
-            characters in identifiers. Some examples of legal names are
-            Number_hits, temp99, and _name.
+            JavaScript supports multiple data types.
+          </p>
+
+          <ul>
+            <li>String</li>
+            <li>Number</li>
+            <li>Boolean</li>
+            <li>Null</li>
+            <li>Undefined</li>
+            <li>Object</li>
+            <li>Array</li>
+          </ul>
+
+          <code>
+let name = "JavaScript";
+let version = 2025;
+let isFun = true;
+          </code>
+        </article>
+      </section>
+
+      <!-- Operators -->
+
+      <section id="Operators">
+        <h2>Operators</h2>
+
+        <article>
+          <p>
+            Operators are used to perform operations on variables and values.
+          </p>
+
+          <code>
+let a = 10;
+let b = 5;
+
+console.log(a + b);
+console.log(a - b);
+console.log(a * b);
+console.log(a / b);
+          </code>
+
+          <ul>
+            <li>Arithmetic Operators</li>
+            <li>Comparison Operators</li>
+            <li>Logical Operators</li>
+            <li>Assignment Operators</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Functions -->
+
+      <section id="Functions">
+        <h2>Functions</h2>
+
+        <article>
+          <p>
+            Functions are reusable blocks of code.
+          </p>
+
+          <code>
+function greet(name){
+  return "Hello " + name;
+}
+
+console.log(greet("Suman"));
+          </code>
+
+          <p>
+            Arrow functions are introduced in ES6.
+          </p>
+
+          <code>
+const add = (a,b) => a + b;
+          </code>
+        </article>
+      </section>
+
+      <!-- Loops -->
+
+      <section id="Loops">
+        <h2>Loops</h2>
+
+        <article>
+          <p>
+            Loops are used to execute code repeatedly.
+          </p>
+
+          <code>
+for(let i = 1; i <= 5; i++){
+  console.log(i);
+}
+          </code>
+
+          <ul>
+            <li>for loop</li>
+            <li>while loop</li>
+            <li>do while loop</li>
+            <li>forEach loop</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Arrays -->
+
+      <section id="Arrays">
+        <h2>Arrays</h2>
+
+        <article>
+          <p>
+            Arrays store multiple values in a single variable.
+          </p>
+
+          <code>
+const fruits = ["Apple", "Banana", "Mango"];
+
+console.log(fruits[0]);
+          </code>
+
+          <p>
+            JavaScript arrays support methods like push, pop, map, filter, and
+            reduce.
           </p>
         </article>
       </section>
+
+      <!-- Objects -->
+
+      <section id="Objects">
+        <h2>Objects</h2>
+
+        <article>
+          <p>
+            Objects store data in key-value pairs.
+          </p>
+
+          <code>
+const user = {
+  name: "Suman",
+  role: "Developer",
+  location: "India"
+};
+
+console.log(user.name);
+          </code>
+        </article>
+      </section>
+
+      <!-- DOM -->
+
+      <section id="DOM_Manipulation">
+        <h2>DOM Manipulation</h2>
+
+        <article>
+          <p>
+            DOM stands for Document Object Model.
+          </p>
+
+          <p>
+            JavaScript can change HTML and CSS dynamically.
+          </p>
+
+          <code>
+document.getElementById("demo")
+.innerHTML = "Hello JavaScript!";
+          </code>
+        </article>
+      </section>
+
+      <!-- ES6 -->
+
+      <section id="ES6_Features">
+        <h2>ES6 Features</h2>
+
+        <article>
+          <ul>
+            <li>Arrow Functions</li>
+            <li>Template Literals</li>
+            <li>Destructuring</li>
+            <li>Spread Operator</li>
+            <li>Modules</li>
+            <li>Classes</li>
+            <li>Promises</li>
+          </ul>
+
+          <code>
+const name = "Suman";
+
+console.log(`Hello ${name}`);
+          </code>
+        </article>
+      </section>
+
+      <!-- Async JS -->
+
+      <section id="Async_JavaScript">
+        <h2>Async JavaScript</h2>
+
+        <article>
+          <p>
+            Asynchronous JavaScript allows non-blocking operations.
+          </p>
+
+          <code>
+async function fetchData(){
+
+  const response = await fetch(
+    "https://api.example.com/data"
+  );
+
+  const data = await response.json();
+
+  console.log(data);
+}
+          </code>
+
+          <p>
+            Async JavaScript is widely used in APIs and real-time applications.
+          </p>
+        </article>
+      </section>
+
+      <!-- Conclusion -->
+
+      <section id="Conclusion">
+        <h2>Conclusion</h2>
+
+        <article>
+          <p>
+            JavaScript is a powerful and flexible programming language that
+            plays a major role in modern web development.
+          </p>
+
+          <p>
+            By learning JavaScript deeply, developers can create dynamic,
+            scalable, and modern applications across multiple platforms.
+          </p>
+
+          <p>
+            Continuous practice and project building are the best ways to master
+            JavaScript.
+          </p>
+        </article>
+      </section>
+
     </main>
   </body>
 </html>
+```
